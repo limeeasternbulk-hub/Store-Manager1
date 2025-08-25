@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your App</title>
+  <!-- Keep your existing CSS links below to preserve UI/UX exactly -->
+  <link rel="stylesheet" href="styles.css" />
+  <!-- If your original program used external CDNs, keep them unchanged here. -->
+  <!-- Example:
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.css" />
+  -->
+</head>
+<body>
+  <!-- 🔽 PASTE YOUR EXISTING HTML (unchanged) BETWEEN THESE MARKERS TO KEEP THE SAME UI/UX 🔽 -->
+  <!-- START: YOUR ORIGINAL UI -->
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store Material Management</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="loginPage">
+  <h2>🔐 Enter Password</h2>
+  <input type="password" id="passwordInput" placeholder="Enter Password">
+  <button onclick="checkPassword()">Login</button>
+</div>
+
+<div id="appPage" style="display:none;">
+  <div style="display:flex; align-items:center; gap:8px;">
+    <h2 style="margin:0;">📦 Store Material Management</h2>
+    <span id="roleBadge" class="badge"></span>
+    <span id="sessionInfo" class="badge" title="Auto logout after inactivity">Session active</span>
+  </div>
+
+  <div class="tabs">
+    <button class="tabbtn active" id="tabStockBtn" onclick="switchTab('stock')">Stock</button>
+    <button class="tabbtn" id="tabHistoryBtn" onclick="switchTab('history')">History</button>
+  </div>
+
+  <div id="controls"></div>
+
+  <!-- ADD FORM -->
+  <div id="addForm" style="display:none; margin-bottom:10px;">
+    <input type="text" id="newCode" placeholder="Item Code">
+    <input type="text" id="newLoc" placeholder="Location">
+    <input type="text" id="newDesc" placeholder="Item Description">
+    <input type="number" id="newQty" placeholder="Add Quantity">
+    <button onclick="addItem()">Add</button>
+    <button onclick="hideAddForm()">Cancel</button>
+  </div>
+
+  <!-- STOCK TABLE -->
+  <div id="stockSection">
+    <table id="stockTable">
+      <thead>
+        <tr>
+          <th>Sr.No</th>
+          <th>Item Code</th>
+          <th>Location</th>
+          <th>Item Description</th>
+          <th>Balance Quantity</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <!-- HISTORY TABLE -->
+  <div id="historySection" style="display:none;">
+    <table id="historyTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Date & Time</th>
+          <th>Action</th>
+          <th>Item Code</th>
+          <th>Description</th>
+          <th>Quantity</th>
+          <th>Balance After</th>
+          <th>Performed By</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+  <!-- END: YOUR ORIGINAL UI -->
+  <!-- Keep your existing JS links below to preserve behavior exactly -->
+  <script src="script.js"></script>
+  <!-- Example external scripts from your original code:
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  -->
+</body>
+</html>

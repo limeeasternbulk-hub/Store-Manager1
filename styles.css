@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+th { background: #f4f4f4; }
+button { margin: 5px; padding: 6px 10px; cursor: pointer; }
+#controls { margin: 10px 0 15px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+input[type="text"], input[type="number"], input[type="password"] { margin: 4px; padding: 6px; }
+#loginPage { text-align:center; margin-top:100px; }
+.badge { display:inline-block; padding:4px 8px; border-radius:12px; background:#eef; border:1px solid #99c; font-size:12px; margin-left:8px; }
+.tabs { margin-top: 6px; }
+.tabbtn { border: 1px solid #ccc; background:#fafafa; }
+.tabbtn.active { background:#e7f1ff; border-color:#77a; }
+.danger { background:#ffecec; border:1px solid #ff8a8a; }
+.right { margin-left:auto; }
+
